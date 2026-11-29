@@ -14,7 +14,8 @@ export type Track = {
 
 /**
  * Reads a track from the API’s JSON. An empty body means nothing is playing,
- * and so does anything that doesn’t look like a track.
+ * and so does anything that doesn’t look like a track. Lit escapes text but
+ * not URLs, so only web URLs count, which keeps out `javascript:` links.
  */
 const parseTrack = (text: string): Track | undefined => {
 	try {
@@ -24,7 +25,8 @@ const parseTrack = (text: string): Track | undefined => {
 
 		return typeof name === 'string' &&
 			typeof artist === 'string' &&
-			typeof url === 'string'
+			typeof url === 'string' &&
+			/^https?:\/\//iv.test(url)
 			? {name, artist, url}
 			: undefined;
 	} catch {

@@ -137,6 +137,22 @@ export const UnexpectedResponseStory: Story = {
 			mockFetch(JSON.stringify({name: track.name}));
 			await waitFor(async () => expect(element.track).toBeUndefined());
 		});
+
+		await step(
+			'clears the track on a URL that isn’t a web URL',
+			async () => {
+				mockFetch(JSON.stringify(track));
+				await waitFor(async () => expect(element.track).toEqual(track));
+				mockFetch(
+					// The script URL is the input under test, it never runs.
+					// eslint-disable-next-line no-script-url
+					JSON.stringify({...track, url: 'javascript:alert(1)'}),
+				);
+				await waitFor(async () =>
+					expect(element.track).toBeUndefined(),
+				);
+			},
+		);
 	},
 };
 

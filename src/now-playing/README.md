@@ -21,7 +21,7 @@ mg-now-playing {
 | `label`    | `label`    | `"Ich höre gerade"`                               | Text in front of the track.          |
 | –          | `track`    | –                                                 | The current `Track` (property only). |
 
-The endpoint answers with `{name, artist, url}` while something is playing and with an empty body otherwise. Anything else that isn’t a track clears it too. A failed request or an error status keeps whatever is shown.
+The endpoint answers with `{name, artist, url}` while something is playing and with an empty body otherwise. Anything else that isn’t a track clears it too, including a track whose `url` isn’t an `http(s)` URL, since Lit escapes text but doesn’t check URLs. A failed request or an error status keeps whatever is shown.
 
 The element polls only while it’s connected and the page is visible. When the page becomes visible again after a full interval, it refreshes right away. A new request aborts a still pending one, so a slow response can’t overwrite a newer one.
 
