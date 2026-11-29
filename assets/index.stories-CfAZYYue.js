@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,r as n,s as r,u as i}from"./iframe-CYXVyuPD.js";import{a,i as o,n as s,r as c,t as l}from"./define-BZuDyQwc.js";var u;function d(){return(d=e((()=>{t(),s(),u=class extends n{static{this.formAssociated=!0}static{this.shadowRootOptions={...n.shadowRootOptions,delegatesFocus:!0}}static{this.properties={type:{type:String,reflect:!0},disabled:{type:Boolean,reflect:!0},formDisabled:{state:!0}}}static{this.styles=i`
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,r as n,s as r,u as i}from"./iframe-B2ZVi8Zm.js";import{a,i as o,n as s,r as c,t as l}from"./define-BZuDyQwc.js";var u;function d(){return(d=e((()=>{t(),s(),u=class extends n{static{this.formAssociated=!0}static{this.shadowRootOptions={...n.shadowRootOptions,delegatesFocus:!0}}static{this.properties={type:{type:String,reflect:!0},disabled:{type:Boolean,reflect:!0},formDisabled:{state:!0}}}static{this.styles=i`
 		:host {
 			--button-branding: var(--branding, oklch(55% 0.2211 349.43deg));
 
