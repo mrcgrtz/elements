@@ -3,13 +3,7 @@
  * @author Marc Görtz <https://marcgoertz.de/>
  */
 
-import {
-	LitElement,
-	css,
-	html,
-	nothing,
-	type ComplexAttributeConverter,
-} from 'lit';
+import {LitElement, css, html, nothing} from 'lit';
 import {format} from 'date-fns';
 import {de} from 'date-fns/locale/de';
 import {
@@ -20,23 +14,10 @@ import {
 	day,
 	isoDateTime,
 } from '../constants/date-formats';
+import {dateTimeConverter, type DateValue} from '../utils/date-time-converter';
 import {define} from '../utils/define';
 
-type DateValue = Date | number | undefined;
-
-/**
- * Accepts a timestamp (`datetime="924379878000"`) or any string `Date`
- * understands (`datetime="1999-04-17T22:11:18"`).
- */
-export const dateTimeConverter: ComplexAttributeConverter<DateValue> = {
-	fromAttribute(value) {
-		if (value === null || value === '') {
-			return undefined;
-		}
-
-		return /^-?\d+$/v.test(value) ? Number(value) : new Date(value);
-	},
-};
+export {dateTimeConverter} from '../utils/date-time-converter';
 
 // eslint-disable-next-line complexity
 const getTimeOfDay = (hours: string) => {
