@@ -47,6 +47,6 @@
     "xo": "^5.0.1"
   },
   "devDependencies": {
-    "browserslist-config-mrcgrtz": "^1.0.1"
+    "browserslist-config-mrcgrtz": "^1.0.2"
   }
 }
