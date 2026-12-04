@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{a as t,n,r,s as i,u as a}from"./iframe-B2ZVi8Zm.js";import{r as o,t as s}from"./style-map-B5iyOLn3.js";import{a as c,i as l,n as u,r as d,t as f}from"./define-BZuDyQwc.js";import{r as p,t as m}from"./if-defined-Cgl47AWE.js";import{c as h,i as g,r as _,s as v}from"./date-formats-CD9SWvYD.js";import{i as y,n as b,r as x,t as S}from"./date-time-converter-BgwN4UeU.js";var C,w,T;function E(){return(E=e((()=>{n(),m(),h(),y(),_(),b(),u(),C=e=>{try{return{iso:v(e,g),display:v(e,`dd. MMM yyyy`,{locale:x})}}catch{return}},w=e=>e!==void 0&&e!==``,T=class extends r{static{this.properties={from:{type:String},fromName:{type:String,attribute:`from-name`},to:{type:String},toName:{type:String,attribute:`to-name`},flight:{type:String},date:{converter:S},passenger:{type:String},label:{type:String}}}static{this.styles=a`
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{a as t,n,r,s as i,u as a}from"./iframe-maK0uxLH.js";import{r as o,t as s}from"./style-map-77xa1z22.js";import{a as c,i as l,n as u,r as d,t as f}from"./define-DxFb6Pp_.js";import{r as p,t as m}from"./if-defined-2i-BUdP3.js";import{c as h,i as g,r as _,s as v}from"./date-formats-DaRsm3Hx.js";import{i as y,n as b,r as x,t as S}from"./date-time-converter-AZPQNVpw.js";var C,w,T;function E(){return(E=e((()=>{n(),m(),h(),y(),_(),b(),u(),C=e=>{try{return{iso:v(e,g),display:v(e,`dd. MMM yyyy`,{locale:x})}}catch{return}},w=e=>e!==void 0&&e!==``,T=class extends r{static{this.properties={from:{type:String},fromName:{type:String,attribute:`from-name`},to:{type:String},toName:{type:String,attribute:`to-name`},flight:{type:String},date:{converter:S},passenger:{type:String},label:{type:String}}}static{this.styles=a`
 		:host {
 			--boarding-pass-surface: var(
 				--boarding-pass-background,
@@ -30,7 +30,8 @@ import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{a as t,n,r,s as i,u as
 			display: flex;
 			align-items: center;
 			justify-content: end;
-			padding: 0 0.25em 1em 0;
+			padding-block: 0 1em;
+			padding-inline: 0 0.25em;
 			border-radius: 0 0 0 10px;
 		}
 
@@ -64,7 +65,8 @@ import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{a as t,n,r,s as i,u as
 			display: flex;
 			align-items: center;
 			margin: 0;
-			padding: 0 0 1em 0.25em;
+			padding-block: 0 1em;
+			padding-inline: 0.25em 0;
 			border-radius: 0 0 10px;
 			line-height: 1.25;
 			list-style-type: none;
@@ -106,7 +108,8 @@ import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{a as t,n,r,s as i,u as
 			.logo::after {
 				content: '';
 				position: absolute;
-				inset: 10px 0;
+				inset-block: 10px;
+				inset-inline: 0;
 				border-inline-start: 1px dashed;
 				inline-size: 1px;
 				opacity: 0.5;
@@ -118,7 +121,8 @@ import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{a as t,n,r,s as i,u as
 			}
 
 			ul {
-				padding: 1em 2em;
+				padding-block: 1em;
+				padding-inline: 2em;
 				border-radius: 0 0 10px 10px;
 				corner-end-end-shape: scoop;
 			}

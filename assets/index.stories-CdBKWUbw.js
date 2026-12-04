@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{a as t,n,r,s as i,u as a}from"./iframe-B2ZVi8Zm.js";import{a as o,i as s,n as c,r as l,t as u}from"./define-BZuDyQwc.js";var d;function f(){return(f=e((()=>{n(),c(),d=class extends r{static{this.shadowRootOptions={...r.shadowRootOptions,delegatesFocus:!0}}static{this.properties={label:{type:String},open:{type:Boolean,reflect:!0},until:{type:String}}}static{this.styles=a`
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{a as t,n,r,s as i,u as a}from"./iframe-maK0uxLH.js";import{a as o,i as s,n as c,r as l,t as u}from"./define-DxFb6Pp_.js";var d;function f(){return(f=e((()=>{n(),c(),d=class extends r{static{this.shadowRootOptions={...r.shadowRootOptions,delegatesFocus:!0}}static{this.properties={label:{type:String},open:{type:Boolean,reflect:!0},until:{type:String}}}static{this.styles=a`
 		:host {
 			--spoiler-quote: var(
 				--quote,
@@ -62,7 +62,8 @@ import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{a as t,n,r,s as i,u as
 			position: absolute;
 			inset-block-start: 0;
 			inset-inline: 0;
-			padding: 0.5em 1em;
+			padding-block: 0.5em;
+			padding-inline: 1em;
 			color: var(--spoiler-emphasis);
 			background-color: var(--spoiler-page);
 			letter-spacing: 0.25ex;

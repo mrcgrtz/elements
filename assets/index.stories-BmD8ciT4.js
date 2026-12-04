@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,r as n,s as r,u as i}from"./iframe-B2ZVi8Zm.js";import{a,i as o,n as s,r as c,t as l}from"./define-BZuDyQwc.js";var u;function d(){return(d=e((()=>{t(),s(),u=class extends n{static{this.formAssociated=!0}static{this.shadowRootOptions={...n.shadowRootOptions,delegatesFocus:!0}}static{this.properties={type:{type:String,reflect:!0},disabled:{type:Boolean,reflect:!0},formDisabled:{state:!0}}}static{this.styles=i`
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t,r as n,s as r,u as i}from"./iframe-maK0uxLH.js";import{a,i as o,n as s,r as c,t as l}from"./define-DxFb6Pp_.js";var u;function d(){return(d=e((()=>{t(),s(),u=class extends n{static{this.formAssociated=!0}static{this.shadowRootOptions={...n.shadowRootOptions,delegatesFocus:!0}}static{this.properties={type:{type:String,reflect:!0},disabled:{type:Boolean,reflect:!0},formDisabled:{state:!0}}}static{this.styles=i`
 		:host {
 			--button-branding: var(--branding, oklch(55% 0.2211 349.43deg));
 
@@ -8,7 +8,8 @@ import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,r as n,s as r,u
 		button {
 			display: inline-block;
 			margin: 0;
-			padding: 0.25rem 1rem;
+			padding-block: 0.25rem;
+			padding-inline: 1rem;
 			border: 0;
 			border-radius: 0.25rem;
 			font-size: inherit;
