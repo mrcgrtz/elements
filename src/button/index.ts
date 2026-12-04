@@ -32,7 +32,8 @@ export class MgButton extends LitElement {
 		button {
 			display: inline-block;
 			margin: 0;
-			padding: 0.25rem 1rem;
+			padding-block: 0.25rem;
+			padding-inline: 1rem;
 			border: 0;
 			border-radius: 0.25rem;
 			font-size: inherit;

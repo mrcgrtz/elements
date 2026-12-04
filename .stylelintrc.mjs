@@ -5,9 +5,10 @@
 const config = {
 	customSyntax: 'postcss-styled-syntax',
 	extends: ['stylelint-config-standard', 'stylelint-prettier/recommended'],
-	plugins: ['stylelint-use-logical'],
 	rules: {
-		'csstools/use-logical': 'always',
+		'property-layout-mappings': 'flow-relative',
+		'unit-layout-mappings': 'flow-relative',
+		'value-keyword-layout-mappings': 'flow-relative',
 	},
 };
 

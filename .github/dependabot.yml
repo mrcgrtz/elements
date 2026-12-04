@@ -45,7 +45,6 @@ updates:
                   - 'stylelint-config-standard'
                   - 'stylelint-formatter-pretty'
                   - 'stylelint-prettier'
-                  - 'stylelint-use-logical'
                   - 'postcss-styled-syntax'
           testing-library:
               patterns:

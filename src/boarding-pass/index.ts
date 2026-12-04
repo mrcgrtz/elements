@@ -69,7 +69,8 @@ export class MgBoardingPass extends LitElement {
 			display: flex;
 			align-items: center;
 			justify-content: end;
-			padding: 0 0.25em 1em 0;
+			padding-block: 0 1em;
+			padding-inline: 0 0.25em;
 			border-radius: 0 0 0 10px;
 		}
 
@@ -103,7 +104,8 @@ export class MgBoardingPass extends LitElement {
 			display: flex;
 			align-items: center;
 			margin: 0;
-			padding: 0 0 1em 0.25em;
+			padding-block: 0 1em;
+			padding-inline: 0.25em 0;
 			border-radius: 0 0 10px;
 			line-height: 1.25;
 			list-style-type: none;
@@ -145,7 +147,8 @@ export class MgBoardingPass extends LitElement {
 			.logo::after {
 				content: '';
 				position: absolute;
-				inset: 10px 0;
+				inset-block: 10px;
+				inset-inline: 0;
 				border-inline-start: 1px dashed;
 				inline-size: 1px;
 				opacity: 0.5;
@@ -157,7 +160,8 @@ export class MgBoardingPass extends LitElement {
 			}
 
 			ul {
-				padding: 1em 2em;
+				padding-block: 1em;
+				padding-inline: 2em;
 				border-radius: 0 0 10px 10px;
 				corner-end-end-shape: scoop;
 			}
