@@ -84,7 +84,8 @@ export class MgSpoiler extends LitElement {
 			position: absolute;
 			inset-block-start: 0;
 			inset-inline: 0;
-			padding: 0.5em 1em;
+			padding-block: 0.5em;
+			padding-inline: 1em;
 			color: var(--spoiler-emphasis);
 			background-color: var(--spoiler-page);
 			letter-spacing: 0.25ex;

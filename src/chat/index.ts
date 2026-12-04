@@ -62,7 +62,8 @@ export class MgChat extends LitElement {
 
 		.action {
 			align-self: center;
-			margin: 0.5rem 0;
+			margin-block: 0.5rem;
+			margin-inline: 0;
 			text-align: center;
 			max-inline-size: 80%;
 			font-size: 0.75rem;
