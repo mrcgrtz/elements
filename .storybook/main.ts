@@ -13,7 +13,7 @@ const config: StorybookConfig = {
 		// through the sidebar’s tag filter.
 		'test-only': {
 			defaultFilterSelection: 'exclude',
-			excludeFromDocsStories: true,
+			hideFromAutodocs: true,
 		},
 	},
 };
