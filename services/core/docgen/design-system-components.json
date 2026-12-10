@@ -1,0 +1,14 @@
+{
+  "components": {
+    "design-system-components": {
+      "id": "design-system-components",
+      "name": "mg-spoiler",
+      "path": "./src/spoiler/stories/index.stories.ts",
+      "jsDocTags": {},
+      "error": {
+        "name": "tag-not-found",
+        "message": "No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+      }
+    }
+  }
+}

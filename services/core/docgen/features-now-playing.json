@@ -1,0 +1,14 @@
+{
+  "components": {
+    "features-now-playing": {
+      "id": "features-now-playing",
+      "name": "mg-now-playing",
+      "path": "./src/now-playing/stories/index.stories.ts",
+      "jsDocTags": {},
+      "error": {
+        "name": "tag-not-found",
+        "message": "No declaration for \"mg-now-playing\" was found from story file src/now-playing/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+      }
+    }
+  }
+}

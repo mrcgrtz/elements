@@ -1,0 +1,27 @@
+{
+  "components": {
+    "features-boarding-pass": {
+      "id": "features-boarding-pass",
+      "name": "mg-boarding-pass",
+      "path": "./src/boarding-pass/stories/index.stories.ts",
+      "stories": {
+        "features-boarding-pass--boarding-pass-story": {
+          "id": "features-boarding-pass--boarding-pass-story",
+          "name": "Boarding pass",
+          "warning": "No static snippet: No declaration for \"mg-boarding-pass\" was found from story file src/boarding-pass/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "features-boarding-pass--airline-boarding-pass-story": {
+          "id": "features-boarding-pass--airline-boarding-pass-story",
+          "name": "Boarding pass, in airline colours",
+          "warning": "No static snippet: No declaration for \"mg-boarding-pass\" was found from story file src/boarding-pass/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "features-boarding-pass--minimal-boarding-pass-story": {
+          "id": "features-boarding-pass--minimal-boarding-pass-story",
+          "name": "Boarding pass, without optional data",
+          "warning": "No static snippet: No declaration for \"mg-boarding-pass\" was found from story file src/boarding-pass/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

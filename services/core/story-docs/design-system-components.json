@@ -1,0 +1,107 @@
+{
+  "components": {
+    "design-system-components": {
+      "id": "design-system-components",
+      "name": "mg-spoiler",
+      "path": "./src/spoiler/stories/index.stories.ts",
+      "stories": {
+        "design-system-components--button-story": {
+          "id": "design-system-components--button-story",
+          "name": "Button",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--disabled-button-story": {
+          "id": "design-system-components--disabled-button-story",
+          "name": "Button, disabled",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--fieldset-button-story": {
+          "id": "design-system-components--fieldset-button-story",
+          "name": "Button, in a disabled fieldset",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--submit-button-story": {
+          "id": "design-system-components--submit-button-story",
+          "name": "Button, submitting a form",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--plain-button-story": {
+          "id": "design-system-components--plain-button-story",
+          "name": "Button, inside a form",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--reset-button-story": {
+          "id": "design-system-components--reset-button-story",
+          "name": "Button, resetting a form",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--formless-button-story": {
+          "id": "design-system-components--formless-button-story",
+          "name": "Button, outside of a form",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--date-time-story": {
+          "id": "design-system-components--date-time-story",
+          "name": "Date and time",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--fixed-date-time-story": {
+          "id": "design-system-components--fixed-date-time-story",
+          "name": "Date and time, fixed",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--invalid-date-time-story": {
+          "id": "design-system-components--invalid-date-time-story",
+          "name": "Date and time, invalid",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--attribute-date-time-story": {
+          "id": "design-system-components--attribute-date-time-story",
+          "name": "Date and time, from attribute",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--times-of-day-story": {
+          "id": "design-system-components--times-of-day-story",
+          "name": "Date and time, on different times of the day",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--hamburger-button-story": {
+          "id": "design-system-components--hamburger-button-story",
+          "name": "Hamburger button",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--custom-labels-hamburger-button-story": {
+          "id": "design-system-components--custom-labels-hamburger-button-story",
+          "name": "Hamburger button, with custom labels",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--spoiler-story": {
+          "id": "design-system-components--spoiler-story",
+          "name": "Spoiler",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--future-spoiler-story": {
+          "id": "design-system-components--future-spoiler-story",
+          "name": "Spoiler, until a future date",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--expired-spoiler-story": {
+          "id": "design-system-components--expired-spoiler-story",
+          "name": "Spoiler, until a past date",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--invalid-spoiler-story": {
+          "id": "design-system-components--invalid-spoiler-story",
+          "name": "Spoiler, until an invalid date",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-components--open-spoiler-story": {
+          "id": "design-system-components--open-spoiler-story",
+          "name": "Spoiler, open",
+          "warning": "No static snippet: No declaration for \"mg-spoiler\" was found from story file src/spoiler/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

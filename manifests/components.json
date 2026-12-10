@@ -1,0 +1,59 @@
+{
+  "v": 1,
+  "components": {
+    "features-boarding-pass": {
+      "id": "features-boarding-pass",
+      "name": "mg-boarding-pass",
+      "docgen": {
+        "$ref": "../services/core/docgen/features-boarding-pass.json#/components/features-boarding-pass"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/features-boarding-pass.json#/components/features-boarding-pass"
+      }
+    },
+    "design-system-components": {
+      "id": "design-system-components",
+      "name": "mg-spoiler",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-components.json#/components/design-system-components"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-components.json#/components/design-system-components"
+      }
+    },
+    "features-chat": {
+      "id": "features-chat",
+      "name": "mg-chat",
+      "docgen": {
+        "$ref": "../services/core/docgen/features-chat.json#/components/features-chat"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/features-chat.json#/components/features-chat"
+      }
+    },
+    "design-system-logos": {
+      "id": "design-system-logos",
+      "name": "mg-logo",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-logos.json#/components/design-system-logos"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-logos.json#/components/design-system-logos"
+      }
+    },
+    "features-now-playing": {
+      "id": "features-now-playing",
+      "name": "mg-now-playing",
+      "docgen": {
+        "$ref": "../services/core/docgen/features-now-playing.json#/components/features-now-playing"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/features-now-playing.json#/components/features-now-playing"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "custom-elements-manifest",
+    "durationMs": 0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "components": {
+    "features-chat": {
+      "id": "features-chat",
+      "name": "mg-chat",
+      "path": "./src/chat/stories/index.stories.ts",
+      "stories": {
+        "features-chat--chat-story": {
+          "id": "features-chat--chat-story",
+          "name": "Chat",
+          "warning": "No static snippet: No declaration for \"mg-chat\" was found from story file src/chat/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "features-chat--basic-chat-story": {
+          "id": "features-chat--basic-chat-story",
+          "name": "Chat, basic",
+          "warning": "No static snippet: No declaration for \"mg-chat\" was found from story file src/chat/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "features-chat--repeated-chat-story": {
+          "id": "features-chat--repeated-chat-story",
+          "name": "Chat, repeated messages",
+          "warning": "No static snippet: No declaration for \"mg-chat\" was found from story file src/chat/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "features-chat--empty-chat-story": {
+          "id": "features-chat--empty-chat-story",
+          "name": "Chat, empty",
+          "warning": "No static snippet: No declaration for \"mg-chat\" was found from story file src/chat/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "features-chat--no-history-chat-story": {
+          "id": "features-chat--no-history-chat-story",
+          "name": "Chat, without history",
+          "warning": "No static snippet: No declaration for \"mg-chat\" was found from story file src/chat/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

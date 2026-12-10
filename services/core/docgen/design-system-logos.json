@@ -1,0 +1,14 @@
+{
+  "components": {
+    "design-system-logos": {
+      "id": "design-system-logos",
+      "name": "mg-logo",
+      "path": "./src/logo/stories/index.stories.ts",
+      "jsDocTags": {},
+      "error": {
+        "name": "tag-not-found",
+        "message": "No declaration for \"mg-logo\" was found from story file src/logo/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+      }
+    }
+  }
+}

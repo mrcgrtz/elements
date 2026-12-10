@@ -1,0 +1,27 @@
+{
+  "components": {
+    "design-system-logos": {
+      "id": "design-system-logos",
+      "name": "mg-logo",
+      "path": "./src/logo/stories/index.stories.ts",
+      "stories": {
+        "design-system-logos--logo-story": {
+          "id": "design-system-logos--logo-story",
+          "name": "Default logo",
+          "warning": "No static snippet: No declaration for \"mg-logo\" was found from story file src/logo/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-logos--solid-color-logo-story": {
+          "id": "design-system-logos--solid-color-logo-story",
+          "name": "Logo with solid color",
+          "warning": "No static snippet: No declaration for \"mg-logo\" was found from story file src/logo/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        },
+        "design-system-logos--bare-logo-story": {
+          "id": "design-system-logos--bare-logo-story",
+          "name": "Logo without attributes",
+          "warning": "No static snippet: No declaration for \"mg-logo\" was found from story file src/logo/stories/index.stories.ts. Searched the tsconfig files covering those files: tsconfig.json. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
