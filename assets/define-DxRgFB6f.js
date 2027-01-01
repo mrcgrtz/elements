@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";var t,e;function r(){return(r=n((()=>{t=async(n,t)=>{let e=n.querySelector(t);return await e.updateComplete,e},e=n=>n.shadowRoot})))()}var i;function a(){return(a=n((()=>{i=(n,t)=>{customElements.get(n)||customElements.define(n,t)}})))()}export{e as a,r as i,a as n,t as r,i as t};
